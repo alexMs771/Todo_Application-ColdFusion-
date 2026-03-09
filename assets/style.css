@@ -1,0 +1,50 @@
+.container{
+    background: #f5f5f5;
+}
+.head{
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 5rem;
+    color:#b83f45;
+    font-weight: 100;
+}
+.newone{
+    width: 100%;
+    background: transparent;
+	box-shadow: inset 0 -1px 5px 0 rgba(185, 6, 6, 0.2);
+}
+.inputbox{
+    border: none;
+    outline: none;
+}
+.inputbox::placeholder{
+    color: #999;
+    font-style: italic;
+}
+.bigContainer:focus-within{
+    border: 1px ridge rgb(170, 93, 93);
+}
+.buttons{
+    margin-left:90px;
+}
+.buttons .btn:hover{
+    border: none;
+    background: transparent;
+    border-color: red;
+}
+.layer{
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2),
+	            0 8px 0 -3px #f6f6f6,
+	            0 9px 1px -3px rgba(0, 0, 0, 0.2),
+	            0 16px 0 -6px #f6f6f6,
+	            0 17px 2px -6px rgba(0, 0, 0, 0.2);
+}
+.editInput{
+    border: none;
+    outline: none;
+    width: 400px;
+    height: 50px;
+    font-size: 20px;
+    background: transparent;
+	box-shadow: inset 0 -1px 5px 0 rgba(185, 6, 6, 0.2);
+}
+
